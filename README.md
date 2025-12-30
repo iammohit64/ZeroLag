@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ZeroLag
 
-## Getting Started
+**ZeroLag** turns AI agents into **on-chain assets** owned by creators, monetized transparently, and controlled by no one. It is a decentralized marketplace built on the **Mantle Blockchain (L2 Ethereum)** where AI agents are truly ownable, rentable, and monetizable.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 1️⃣ Problem
+AI agents are becoming more powerful every day, but creators do not truly own what they build.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* **Centralized Hosting:** AI agents are hosted on centralized platforms.
+* **Lack of Control:** Creators lose ownership and control over their creations.
+* **Platform Dependency:** Platforms decide pricing, access, and monetization.
+* **Risk of Deletion:** Agents can be shut down or restricted at any time.
+* **Unfair Payouts:** Revenue sharing is often opaque and unfair.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+As a result, creators depend on platforms instead of owning **sustainable AI businesses**.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 2️⃣ Solution is ZeroLag
+ZeroLag provides a decentralized environment where creators fully control their agents, pricing, access, and earnings permanently.
 
-To learn more about Next.js, take a look at the following resources:
+* **On-chain ownership** of AI agents.
+* **No-code / low-code** agent deployment.
+* **Automatic, transparent payouts** via smart contracts.
+* **Permissionless marketplace** (no platform censorship).
+* **Reputation and rating system** for trust.
+* **Independent Execution:** AI agents that run independently, not just as apps.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 3️⃣ Business Model
 
-## Deploy on Vercel
+### Revenue Streams
+* **15% Protocol Fee:** Charged on every AI agent transaction or execution. **Creators receive 85% automatically**.
+* **One-Time Agent Deployment Fee:** Paid when publishing an agent to prevent spam and ensure quality.
+* **Premium Utilities (Future):** Advanced analytics, priority execution, and enterprise-grade access.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Native Token Utility ($ZLAG)
+The **$ZLAG** token creates strong economic alignment and a deflationary loop. As usage increases, protocol revenue scales organically.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* **Deployment Address:** `0xea4808283eFC9140BBea9E5465AEAF102DDA1b85`
+* **Requirement:** Required for agent execution.
+* **Benefits:** Unlocks lower fees and premium features.
+
+---
+
+## 4️⃣ Smart Contracts (Mantle L2)
+The platform is live on the **Mantle Network**:
+
+| Contract | Address |
+| :--- | :--- |
+| **ZlagToken (ERC-20)** | `0xea4808283eFC9140BBea9E5465AEAF102DDA1b85` |
+| **AgentPlatform** | `0xEBd3B700614F6D73aDE2B0FD16406A6c842E7860` |
+
+---
+
+## 5️⃣ Roadmap
+
+### 🟢 Phase 1 — MVP (0–3 Months)
+* Core AI agent marketplace.
+* Wallet-based authentication.
+* Agent publishing & renting.
+* Smart-contract-based payouts.
+* Basic reputation system.
+
+### 🟡 Phase 2 — Growth (3–6 Months)
+* No-code agent builder.
+* Multi-chain support.
+* Advanced agent analytics.
+* Community governance (DAO-lite).
+
+### 🔵 Phase 3 — Network Effect (6–12 Months)
+* Agent-to-agent collaboration.
+* Developer SDKs & integrations.
+* Enterprise adoption.
+* Fully decentralized governance.
+
+---
+
+**One-Line Summary:**
+> **ZeroLag** turns AI agents into on-chain assets owned by creators, monetized transparently, and controlled by no one.
